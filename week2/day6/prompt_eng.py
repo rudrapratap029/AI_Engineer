@@ -30,11 +30,43 @@ def llm_ans(prompt) :
 
 
 
-bad_prompt = """
+
+good_prompt = """
+
+#Role-
+you are a support assistent at a mobile/laptop company.
+
+#Task -
+you have to classify the isssue in to categories.
+
+#Constraints - 
+Classify the issue in to these 3 category - Technical issue , refund Issue , billing isuue.
+
+# Output format - 
+Give the issue in one word . the one word should be from the give 3 categories.
+
+# Example -
+for instances if user complain my refund is not credit yet then category in refund.
+
+# Fallback 
+If the issue is unrelated it is not from the give constrints then return other or sorry i can't resolve this issue.
+
+
 This is a user complain 
-My laptop is not working 
+
+i am not happy with my laptop
+
 Classify this 
 """
+print(llm_ans(good_prompt))
+
+bad_prompt = """ This is a user complain 
+
+i am not happy with my laptop
+
+Classify this """
+
 print(llm_ans(bad_prompt))
+
 
 

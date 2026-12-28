@@ -28,9 +28,6 @@ def llm_ans(prompt) :
 
   return ans 
 
-
-
-
 good_prompt = """
 
 #Role-
